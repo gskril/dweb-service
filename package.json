@@ -16,6 +16,6 @@
   },
   "dependencies": {
     "@ensdomains/ensjs": "^4.3.1",
-    "viem": "2.55.19"
+    "viem": "2.58.10"
   }
 }
